@@ -1,2 +1,3 @@
-# kg_builder_25
-Assignments related to KG Builder 2025 cohort
+# http://f1kg.xyz/ 
+## An RDF-Built Formula 1 Knowledge Graph 
+
